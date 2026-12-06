@@ -1,2 +1,11 @@
-# E-Commerce-Customer-Satisfaction-Score-Prediction-using-Deep-Learning
-This project uses a Deep Learning Artificial Neural Network (ANN) to predict Customer Satisfaction (CSAT) scores in e-commerce. By analyzing customer interactions, order details, and service feedback, it enables real-time satisfaction monitoring, pattern detection, and proactive improvements in customer experience.
+<p align="center">
+  <img src="docs/project-banner.svg" width="960" alt="Customer Satisfaction Prediction · E-commerce deep learning project brief">
+</p>
+
+# Customer Satisfaction Prediction
+
+This project brief describes using an artificial neural network to predict customer satisfaction scores from e-commerce interactions, order details, and service feedback.
+
+## Repository status
+
+The public repository contains the brief. Training code, source data, and model evaluation artifacts are not included.
